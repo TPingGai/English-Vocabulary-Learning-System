@@ -57,8 +57,7 @@ API 文件：[HackMD](https://hackmd.io/@wphaistse/rkXUr-aeQg)
 
 API 測試：[Swagger](https://desktop-p1ak8pv.tail5ea3a4.ts.net/swagger)
 
-若後端更換伺服器，請修改 `index.html` 內的 `API_BASE`。若新舊 API 規格一致，不需修改其他串接程式。
-
+若後端更換伺服器，請修改`API_BASE`。
 ```javascript
 const API_BASE='https://desktop-p1ak8pv.tail5ea3a4.ts.net/api';
 ```
